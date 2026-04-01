@@ -1,5 +1,5 @@
 const API_BASE_URL = import.meta.env.VITE_API_URL;
-
+//simple changes tried doing to check for pull request and merge
 class TaskService {
   async getAllTasks() {
     const response = await fetch(`${API_BASE_URL}/tasks`);
